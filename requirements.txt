@@ -1,0 +1,10 @@
+torch
+numpy
+pandas
+scipy
+mne>=1.12
+scikit-learn
+matplotlib
+seaborn
+tqdm
+codecarbon
